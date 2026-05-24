@@ -1,0 +1,22 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage":                    "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME":               "dotnet-isolated",
+    "DOTNET_ENVIRONMENT":                     "Development",
+    "APPLICATIONINSIGHTS_CONNECTION_STRING":  "<your-connection-string>",
+
+    "Ingestion__CosmosEndpoint":              "https://<your-account>.documents.azure.com:443/",
+    "Ingestion__DatabaseName":                "<your-database>",
+    "Ingestion__KeyVaultUri":                 "",
+    "Ingestion__ManagedIdentityClientId":     "",
+    "Ingestion__StorageQueueUri":             "",
+    "Ingestion__DeadLetterQueueName":         "reference-data-deadletter",
+    "Ingestion__MaxBlobBytes":                "52428800",
+    "Ingestion__MaxItemFailures":             "0",
+    "Ingestion__PartitionKeyField":           "type",
+    "Ingestion__CosmosApplicationRegion":     "East US",
+    "Ingestion__CosmosMaxRetryAttempts":      "9",
+    "Ingestion__CosmosMaxRetryWaitSeconds":   "30"
+  }
+}
